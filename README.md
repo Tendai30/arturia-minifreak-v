@@ -75,3 +75,4 @@ No factory oscillator types were removed in 2.1, and all previously shipped pres
 Arturia and Minifreak V are trademarks of Arturia. This page describes the Windows release and is not affiliated with or endorsed by the manufacturer. Version details and dates reflect the shipped installer.
 
 <!-- m:c1db6c100e -->
+
